@@ -35,7 +35,15 @@ const Contact = () => {
 
         <div className="flex flex-col items-center text-center">
           <p className="mb-10 font-general text-[10px] uppercase">
-            Join Zentry
+            Join my community on{' '}
+            <a
+              href="https://t.me/lknzmzdhub"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline text-blue-500 hover:text-blue-700"
+            >
+              Telegram
+            </a>
           </p>
 
           <AnimatedTitle
