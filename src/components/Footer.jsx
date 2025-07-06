@@ -1,10 +1,10 @@
-import { FaDiscord, FaMedium, FaTwitter, FaYoutube } from "react-icons/fa";
+import { FaDiscord, FaMedium, FaTwitter, FaYoutube, FaInstagram } from "react-icons/fa";
 
 const socialLinks = [
   { href: "https://discord.com", icon: <FaDiscord /> },
-  { href: "https://twitter.com", icon: <FaTwitter /> },
-  { href: "https://youtube.com", icon: <FaYoutube /> },
-  { href: "https://medium.com", icon: <FaMedium /> },
+  { href: "https://x.com/lknzmzd", icon: <FaTwitter /> },
+  { href: "https://www.youtube.com/@Lknzmzd", icon: <FaYoutube /> },
+  { href: "https://www.instagram.com/lknzmzdx/", icon: <FaInstagram /> },
 ];
 
 const Footer = () => {
