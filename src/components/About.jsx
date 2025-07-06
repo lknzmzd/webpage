@@ -30,11 +30,11 @@ const About = () => {
     <div id="about" className="min-h-screen w-screen">
       <div className="relative mb-8 mt-36 flex flex-col items-center gap-5">
         <p className="font-general text-sm uppercase md:text-[10px]">
-          Welcome to LKNZMZD
+          Welcome to LKNZMZD Robotics Lab
         </p>
 
         <AnimatedTitle
-          title="Disc<b>o</b>ver the world's <br /> largest shared <b>a</b>dventure"
+          title="Build the Future <br /> with <b>Robotics</b> and C<b>o</b>de"
           containerClass="mt-5 !text-black text-center"
         />
 

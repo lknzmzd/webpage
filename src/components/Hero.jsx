@@ -147,16 +147,16 @@ const Hero = () => {
         <div className="absolute left-0 top-0 z-40 size-full">
           <div className="mt-24 px-5 sm:px-10">
             <h1 className="special-font hero-heading text-blue-100">
-              redefi<b>n</b>e
+              my <b>robo </b>world
             </h1>
 
             <p className="mb-5 max-w-64 font-robert-regular text-blue-100">
-              Enter the Metagame Layer <br /> Unleash the Play Economy
+              Welcome to LKNZMZD <br /> your gateway to futuristic robotics and automation
             </p>
 
             <Button
               id="watch-trailer"
-              title="Watch trailer"
+              title="Explore Projects"
               leftIcon={<TiLocationArrow />}
               containerClass="bg-yellow-300 flex-center gap-1"
             />
