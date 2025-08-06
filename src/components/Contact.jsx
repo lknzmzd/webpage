@@ -1,37 +1,15 @@
-import AnimatedTitle from "./AnimatedTitle";
+import { useState } from "react";
+import Modal from "./Modal"; // adjust path if needed
 import Button from "./Button";
-
-const ImageClipBox = ({ src, clipClass }) => (
-  <div className={clipClass}>
-    <img src={src} />
-  </div>
-);
+import AnimatedTitle from "./AnimatedTitle";
 
 const Contact = () => {
-  return (
-    <div id="contact" className="my-20 min-h-96 w-screen  px-10">
-      <div className="relative rounded-lg bg-black py-24 text-blue-50 sm:overflow-hidden">
-        <div className="absolute -left-20 top-0 hidden h-full w-72 overflow-hidden sm:block lg:left-20 lg:w-96">
-          <ImageClipBox
-            src="/img/contact-1.webp"
-            clipClass="contact-clip-path-1"
-          />
-          <ImageClipBox
-            src="/img/contact-2.webp"
-            clipClass="contact-clip-path-2 lg:translate-y-40 translate-y-60"
-          />
-        </div>
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
-        <div className="absolute -top-40 left-20 w-60 sm:top-1/2 md:left-auto md:right-10 lg:top-20 lg:w-80">
-          <ImageClipBox
-            src="/img/swordman-partial.webp"
-            clipClass="absolute md:scale-125"
-          />
-          <ImageClipBox
-            src="/img/swordman.webp"
-            clipClass="sword-man-clip-path md:scale-125"
-          />
-        </div>
+  return (
+    <div id="contact" className="my-20 min-h-96 w-screen px-10">
+      <div className="relative rounded-lg bg-black py-24 text-blue-50 sm:overflow-hidden">
+        {/* ... your image elements ... */}
 
         <div className="flex flex-col items-center text-center">
           <p className="mb-10 font-general text-[10px] uppercase">
@@ -51,11 +29,36 @@ const Contact = () => {
             className="special-font !md:text-[6.2rem] w-full font-zentry !text-5xl !font-black !leading-[.9]"
           />
 
-        
-          <Button title="contact us" containerClass="mt-10 cursor-pointer" />
-          
+          <Button
+            title="Contact Us"
+            containerClass="mt-10 cursor-pointer"
+            onClick={() => setIsModalOpen(true)}
+          />
         </div>
       </div>
+
+      <Modal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
+        <h2 className="text-2xl font-bold mb-4">Get in Touch</h2>
+        <form className="flex flex-col gap-4">
+          <input
+            type="text"
+            placeholder="Your Name"
+            className="border px-3 py-2 rounded"
+          />
+          <input
+            type="email"
+            placeholder="Your Email"
+            className="border px-3 py-2 rounded"
+          />
+          <textarea
+            placeholder="Your Message"
+            className="border px-3 py-2 rounded"
+          />
+          <button type="submit" className="bg-black text-white py-2 rounded">
+            Send
+          </button>
+        </form>
+      </Modal>
     </div>
   );
 };
