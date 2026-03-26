@@ -1,5 +1,6 @@
 import { useState, useRef } from "react";
 import { TiLocationArrow } from "react-icons/ti";
+import { Link } from "react-router-dom";
 
 export const BentoTilt = ({ children, className = "" }) => {
   const [transformStyle, setTransformStyle] = useState("");
@@ -38,13 +39,14 @@ export const BentoTilt = ({ children, className = "" }) => {
   );
 };
 
-export const BentoCard = ({ src, title, description, isComingSoon }) => {
+export const BentoCard = ({ src, title, description, link }) => {
   const [cursorPosition, setCursorPosition] = useState({ x: 0, y: 0 });
   const [hoverOpacity, setHoverOpacity] = useState(0);
   const hoverButtonRef = useRef(null);
 
   const handleMouseMove = (event) => {
     if (!hoverButtonRef.current) return;
+
     const rect = hoverButtonRef.current.getBoundingClientRect();
 
     setCursorPosition({
@@ -57,14 +59,18 @@ export const BentoCard = ({ src, title, description, isComingSoon }) => {
   const handleMouseLeave = () => setHoverOpacity(0);
 
   return (
-    <div className="relative size-full">
+    <div className="relative size-full overflow-hidden">
       <video
         src={src}
         loop
         muted
         autoPlay
+        playsInline
         className="absolute left-0 top-0 size-full object-cover object-center"
       />
+
+      <div className="absolute inset-0 bg-black/20" />
+
       <div className="relative z-10 flex size-full flex-col justify-between p-5 text-blue-50">
         <div>
           <h1 className="bento-title special-font">{title}</h1>
@@ -73,15 +79,15 @@ export const BentoCard = ({ src, title, description, isComingSoon }) => {
           )}
         </div>
 
-        {isComingSoon && (
-          <div
+        {link && (
+          <Link
+            to={link}
             ref={hoverButtonRef}
             onMouseMove={handleMouseMove}
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
-            className="border-hsla relative flex w-fit cursor-pointer items-center gap-1 overflow-hidden rounded-full bg-black px-5 py-2 text-xs uppercase text-white/20"
+            className="border-hsla relative flex w-fit items-center gap-1 overflow-hidden rounded-full bg-black px-5 py-2 text-xs uppercase text-white/80 transition duration-300 hover:text-white"
           >
-            {/* Radial gradient hover effect */}
             <div
               className="pointer-events-none absolute -inset-px opacity-0 transition duration-300"
               style={{
@@ -90,8 +96,8 @@ export const BentoCard = ({ src, title, description, isComingSoon }) => {
               }}
             />
             <TiLocationArrow className="relative z-20" />
-            <p className="relative z-20">coming soon</p>
-          </div>
+            <p className="relative z-20">explore builds →</p>
+          </Link>
         )}
       </div>
     </div>
@@ -106,8 +112,9 @@ const Features = () => (
           Step Into the Robotics Realm
         </p>
         <p className="max-w-md font-circular-web text-lg text-blue-50 opacity-50">
-          Dive into a futuristic journey where coding, electronics, and innovation merge
-          into an evolving tech ecosystem—created by and for makers like you.
+          Dive into a futuristic journey where coding, electronics, and
+          innovation merge into an evolving tech ecosystem—created by and for
+          makers like you.
         </p>
       </div>
 
@@ -116,11 +123,11 @@ const Features = () => (
           src="videos/feature-1.mp4"
           title={
             <>
-              radia<b>n</b>t
+              lknzm<b>z</b>d
             </>
           }
-          description="A cross-platform metagame app, turning your activities across Web2 and Web3 games into a rewarding adventure."
-          isComingSoon
+          description="A robotics and engineering platform building real-world systems across hardware, software, and automation."
+          link="/projects"
         />
       </BentoTilt>
 
@@ -130,11 +137,11 @@ const Features = () => (
             src="videos/feature-2.mp4"
             title={
               <>
-                zig<b>m</b>a
+                in<b>m</b>oov
               </>
             }
-            description="An anime and gaming-inspired NFT collection - the IP primed for expansion."
-            isComingSoon
+            description="Servo-driven humanoid robotics platform with real-time control and calibration."
+            link="/projects/inmoov"
           />
         </BentoTilt>
 
@@ -143,11 +150,11 @@ const Features = () => (
             src="videos/feature-3.mp4"
             title={
               <>
-                n<b>e</b>xus
+                ob<b>s</b>erver
               </>
             }
-            description="A gamified social hub, adding a new dimension of play to social interaction for Web3 communities."
-            isComingSoon
+            description="Multi-eye mechanical system using synchronized servo movement and reactive behavior."
+            link="/projects/observer"
           />
         </BentoTilt>
 
@@ -156,21 +163,27 @@ const Features = () => (
             src="videos/feature-4.mp4"
             title={
               <>
-                az<b>u</b>l
+                ch<b>e</b>ss
               </>
             }
-            description="A cross-world AI Agent - elevating your gameplay to be more fun and productive."
-            isComingSoon
+            description="Embedded sensor grid with LED feedback for real-time piece detection."
+            link="/projects/smart-chess-board"
           />
         </BentoTilt>
 
         <BentoTilt className="bento-tilt_2">
           <div className="flex size-full flex-col justify-between bg-violet-300 p-5">
             <h1 className="bento-title special-font max-w-64 text-black">
-              M<b>o</b>re co<b>m</b>ing s<b>o</b>on.
+              M<b>o</b>re b<b>u</b>ilds ahe<b>a</b>d.
             </h1>
 
-            <TiLocationArrow className="m-5 scale-[5] self-end" />
+            <Link
+              to="/projects"
+              className="m-5 flex items-center gap-2 self-end rounded-full bg-black px-4 py-2 text-xs uppercase text-white transition hover:bg-black/80"
+            >
+              <TiLocationArrow />
+              <span>view all</span>
+            </Link>
           </div>
         </BentoTilt>
 
@@ -180,6 +193,7 @@ const Features = () => (
             loop
             muted
             autoPlay
+            playsInline
             className="size-full object-cover object-center"
           />
         </BentoTilt>
