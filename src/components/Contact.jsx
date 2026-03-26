@@ -25,8 +25,8 @@ const Contact = () => {
           </p>
 
           <AnimatedTitle
-            title="let's build the <br /> new era of <br /> robotic innovation"
-            className="special-font !md:text-[6.2rem] w-full font-zentry !text-5xl !font-light !leading-[.9]"
+            title="let&#39;s b<b>u</b>ild the <br /> new era of <br /> ro<b>bo</b>tic inn<b>o</b>vation"
+            className="special-font !md:text-[6.2rem] w-full font-zentry !text-5xl !font-black !leading-[.9]"
           />
 
           <Button

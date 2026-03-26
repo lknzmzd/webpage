@@ -1,22 +1,31 @@
-import About from "./components/About";
-import Hero from "./components/Hero";
-import NavBar from "./components/Navbar";
-import Features from "./components/Features";
-import Story from "./components/Story";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import Projects from "./pages/Projects";
+import Tools from "./pages/Tools";
+import AboutPage from "./pages/AboutPage";
+import ContactPage from "./pages/ContactPage";
+import RobotLogParser from "./pages/RobotLogParser";
+import Observer from "./pages/Observer";
+import InMoovPage from "./pages/InMoovPage";
+import CompactRobotPage from "./pages/CompactRobotPage";
+import SmartChessBoardPage from "./pages/SmartChessBoardPage";
 
 function App() {
   return (
-    <main className="relative min-h-screen w-screen overflow-x-hidden">
-      <NavBar />
-      <Hero />
-      <About />
-      <Features />
-      <Story />
-      <Contact />
-      <Footer />
-    </main>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/projects" element={<Projects />} />
+        <Route path="/tools" element={<Tools />} />
+        <Route path="/tools/robot-log-parser" element={<RobotLogParser />} />
+        <Route path="/about" element={<AboutPage />} />
+        <Route path="/contact" element={<ContactPage />} />
+        <Route path="/projects/observer" element={<Observer />} />
+        <Route path="/projects/inmoov" element={<InMoovPage />} />
+        <Route path="/projects/compact-robot" element={<CompactRobotPage />} />
+        <Route path="/projects/smart-chess-board" element={<SmartChessBoardPage />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
