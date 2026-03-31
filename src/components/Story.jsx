@@ -111,8 +111,9 @@ const FloatingImage = () => {
 
             <Button
               id="realm-btn"
-              title="explore our mission"
+              title="explore the system →"
               containerClass="mt-5"
+              to="/about"
             />
           </div>
         </div>
