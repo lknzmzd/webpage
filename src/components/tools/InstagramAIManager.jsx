@@ -16,11 +16,12 @@ const InstagramAIManager = () => {
 
         <p className="mt-6 max-w-3xl text-base leading-7 text-white/70 md:text-lg">
           Internal content automation module for generating, preparing, and
-          publishing Instagram posts through AI-assisted workflows. Designed to
-          connect content strategy, media generation, storage handling, and
-          API-based publishing into a repeatable operational pipeline.
+          publishing Instagram posts through AI-assisted workflows. Connects
+          content strategy, media generation, storage handling, and API-based
+          publishing into a continuous operational pipeline.
         </p>
 
+        {/* SYSTEM META */}
         <div className="mt-8 grid gap-3 md:grid-cols-2 xl:grid-cols-5">
           <div className="rounded-xl border border-white/10 bg-white/5 p-4">
             <p className="text-[11px] uppercase tracking-[0.18em] text-white/40">
@@ -64,19 +65,35 @@ const InstagramAIManager = () => {
           </div>
         </div>
 
+        {/* ACTION BUTTONS */}
         <div className="mt-10 flex flex-wrap gap-4">
+          {/* AI SYSTEM */}
           <a
-            href="https://lknzmzd.com/tools"
+            href="https://ai.lknzmzd.xyz"
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-white/80"
           >
-            Return to Tooling Layer
+            Launch AI Pipeline
           </a>
 
-          <span className="rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white/70">
-            Queue Ready • API Linked • Publishing Pending
+          {/* INSTAGRAM OUTPUT */}
+          <a
+            href="https://www.instagram.com/mortaena/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-pink-400/20 bg-pink-500/10 px-6 py-3 text-sm font-medium text-pink-300 transition hover:border-pink-300/40 hover:bg-pink-500/20"
+          >
+            View Instagram Output
+          </a>
+
+          {/* STATUS TAG */}
+          <span className="rounded-full border border-purple-400/20 bg-purple-500/10 px-6 py-3 text-sm font-medium text-purple-300">
+            External Node • AI System • Live Pipeline
           </span>
         </div>
 
+        {/* SYSTEM POSITION + ROLE */}
         <div className="mt-16 grid gap-6 md:grid-cols-2">
           <div className="rounded-xl border border-white/10 bg-white/5 p-6">
             <p className="text-xs uppercase tracking-[0.2em] text-white/40">
@@ -92,14 +109,14 @@ const InstagramAIManager = () => {
               SYSTEM ROLE
             </p>
             <p className="mt-4 text-sm leading-7 text-white/65 md:text-base">
-              This module transforms content strategy into scheduled Instagram
-              output. It acts as an operational bridge between AI prompt
-              generation, media creation, asset storage, and automated platform
-              publishing.
+              Transforms content strategy into automated Instagram output. Acts
+              as a bridge between AI generation, media preparation, storage
+              systems, and platform-level publishing workflows.
             </p>
           </div>
         </div>
 
+        {/* OUTPUT FLOW */}
         <div className="mt-16 rounded-xl border border-white/10 bg-white/5 p-6">
           <p className="text-xs uppercase tracking-[0.2em] text-white/40">
             OUTPUT FLOW
@@ -111,9 +128,9 @@ const InstagramAIManager = () => {
                 INPUT
               </p>
               <div className="mt-4 space-y-3 text-sm text-white/65">
-                <p>→ receives posting schedule</p>
-                <p>→ accepts content strategy and prompt logic</p>
-                <p>→ uses account tokens and publishing configuration</p>
+                <p>→ posting schedule</p>
+                <p>→ content strategy</p>
+                <p>→ API credentials</p>
               </div>
             </div>
 
@@ -122,10 +139,10 @@ const InstagramAIManager = () => {
                 PROCESSING
               </p>
               <div className="mt-4 space-y-3 text-sm text-white/65">
-                <p>→ generates captions and visual prompts</p>
-                <p>→ creates or prepares media assets</p>
-                <p>→ uploads assets to storage</p>
-                <p>→ triggers Instagram publishing workflow</p>
+                <p>→ generate captions and prompts</p>
+                <p>→ create media assets</p>
+                <p>→ upload to storage</p>
+                <p>→ trigger publish flow</p>
               </div>
             </div>
 
@@ -135,21 +152,22 @@ const InstagramAIManager = () => {
               </p>
               <div className="mt-4 space-y-3 text-sm text-white/65">
                 <p>→ published Instagram posts</p>
-                <p>→ reusable content queue</p>
-                <p>→ media asset records and publishing logs</p>
+                <p>→ content queue</p>
+                <p>→ system logs</p>
               </div>
             </div>
           </div>
         </div>
 
+        {/* CORE COMPONENTS */}
         <div className="mt-16 grid gap-6 md:grid-cols-2">
           <div className="rounded-xl border border-white/10 bg-white/5 p-6">
             <p className="text-xs uppercase tracking-[0.18em] text-white/40">
               CONTENT GENERATION
             </p>
             <p className="mt-3 text-sm leading-7 text-white/65">
-              Produces captions, hashtags, prompt structures, and post concepts
-              aligned with the active content strategy of the system.
+              Generates captions, hooks, hashtags, and visual prompts aligned
+              with system-level content strategy.
             </p>
           </div>
 
@@ -158,8 +176,8 @@ const InstagramAIManager = () => {
               MEDIA PIPELINE
             </p>
             <p className="mt-3 text-sm leading-7 text-white/65">
-              Prepares image or video assets for publication through generation,
-              export, formatting, and storage-ready processing steps.
+              Handles creation, formatting, and preparation of visual assets for
+              publishing.
             </p>
           </div>
 
@@ -168,8 +186,8 @@ const InstagramAIManager = () => {
               API PUBLISHING
             </p>
             <p className="mt-3 text-sm leading-7 text-white/65">
-              Connects prepared media to the Instagram publishing flow through
-              authenticated API requests and controlled posting logic.
+              Connects system output to Instagram via API-based publishing and
+              automation logic.
             </p>
           </div>
 
@@ -178,12 +196,13 @@ const InstagramAIManager = () => {
               AUTOMATION CONTROL
             </p>
             <p className="mt-3 text-sm leading-7 text-white/65">
-              Supports scheduled posting, queue management, token maintenance,
-              and logging for stable day-to-day publishing operations.
+              Manages scheduling, queue handling, token lifecycle, and system
+              reliability.
             </p>
           </div>
         </div>
 
+        {/* DEPLOYMENT */}
         <div className="mt-16 rounded-xl border border-white/10 bg-white/5 p-6">
           <p className="text-xs uppercase tracking-[0.2em] text-white/40">
             DEPLOYMENT NODES
@@ -192,40 +211,41 @@ const InstagramAIManager = () => {
           <div className="mt-6 grid gap-6 md:grid-cols-2">
             <div className="rounded-xl border border-white/10 bg-black/30 p-5">
               <p className="text-xs uppercase tracking-[0.18em] text-white/40">
-                DEVELOPMENT NODE
+                AI EXECUTION NODE
               </p>
               <p className="mt-3 text-sm text-white/70">
-                Local / GitHub / staging environment
+                ai.lknzmzd.xyz
               </p>
-              <div className="mt-4 space-y-2 text-sm leading-7 text-white/60">
-                <p>→ content workflow testing</p>
-                <p>→ storage and publishing validation</p>
+              <div className="mt-4 space-y-2 text-sm text-white/60">
+                <p>→ automation engine</p>
+                <p>→ scheduled publishing</p>
               </div>
             </div>
 
             <div className="rounded-xl border border-white/10 bg-black/30 p-5">
               <p className="text-xs uppercase tracking-[0.18em] text-white/40">
-                PRODUCTION NODE
+                OUTPUT CHANNEL
               </p>
               <p className="mt-3 text-sm text-white/70">
-                Cloudflare deployment target
+                instagram.com/mortaena
               </p>
-              <div className="mt-4 space-y-2 text-sm leading-7 text-white/60">
-                <p>→ scheduled automation execution</p>
-                <p>→ live post publishing and monitoring</p>
+              <div className="mt-4 space-y-2 text-sm text-white/60">
+                <p>→ live content feed</p>
+                <p>→ public-facing output</p>
               </div>
             </div>
           </div>
         </div>
 
+        {/* FUTURE */}
         <div className="mt-16 rounded-xl border border-white/10 bg-white/5 p-6">
           <p className="text-xs uppercase tracking-[0.2em] text-white/40">
             SYSTEM EVOLUTION
           </p>
           <p className="mt-4 max-w-3xl text-sm leading-7 text-white/65 md:text-base">
-            Planned expansion includes full scheduling automation, approval
-            queue logic, token refresh handling, publish-state tracking, and
-            deeper integration into the broader LKNZMZD operational system.
+            Planned upgrades include full automation scheduling, approval queue,
+            live system metrics, publishing analytics, and integration into the
+            LKNZMZD system dashboard.
           </p>
         </div>
       </div>
