@@ -17,17 +17,24 @@ const tools = [
     description:
       "Converts raw warehouse robot incident logs into standardized TSV format for Feishu. Includes rule-based classification, validation, and assisted correction for unmatched cases.",
   },
+  
   {
     id: "TL-02",
-    title: "AI Monitor",
-    slug: "ai-monitor",
-    status: "Planned",
-    type: "Monitoring / Detection",
-    env: "Warehouse Robotics",
-    outputFlow: ["receives parsed incident input", "surfaces system state"],
+    title: "Instagram AI Manager",
+    slug: "instagram-ai-manager",
+    status: "Active",
+    type: "Content Automation / AI",
+    env: "Social Media System",
+    outputFlow: [
+      "generates captions and prompts",
+      "creates media assets",
+      "uploads to storage",
+      "publishes via Instagram API",
+    ],
     description:
-      "Future monitoring system for detecting robot issues, tracking state, and surfacing operational insights.",
+      "Automated content generation and publishing pipeline for Instagram using AI, media processing, storage handling, and API-based deployment.",
   },
+
   {
     id: "TL-03",
     title: "Incident Classifier",
@@ -92,6 +99,7 @@ const Tools = () => {
         <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {tools.map((tool) => {
             const isLive = tool.status === "Live";
+            const isActive = tool.status === "Active";
 
             return (
               <div
@@ -99,6 +107,8 @@ const Tools = () => {
                 className={`group rounded-2xl p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-[2px] ${
                   isLive
                     ? "border border-green-400/20 bg-gradient-to-b from-green-500/[0.07] to-white/[0.04] hover:border-green-300/30 hover:shadow-[0_0_45px_rgba(74,222,128,0.10)]"
+                    : isActive
+                    ? "border border-purple-400/20 bg-gradient-to-b from-purple-500/[0.07] to-white/[0.04] hover:border-purple-300/30 hover:shadow-[0_0_45px_rgba(168,85,247,0.12)]"
                     : "border border-white/10 bg-white/[0.04] hover:border-white/25 hover:bg-white/[0.07] hover:shadow-[0_0_40px_rgba(255,255,255,0.08)]"
                 }`}
               >
@@ -116,6 +126,8 @@ const Tools = () => {
                     className={`rounded-full px-3 py-1 text-[11px] font-medium uppercase tracking-[0.16em] ${
                       isLive
                         ? "border border-green-400/20 bg-green-500/10 text-green-300"
+                        : isActive
+                        ? "border border-purple-400/20 bg-purple-500/10 text-purple-300"
                         : "border border-white/10 bg-white/5 text-white/50"
                     }`}
                   >
@@ -157,7 +169,7 @@ const Tools = () => {
                   </div>
                 </div>
 
-                {isLive ? (
+                {(isLive || isActive) ? (
                   <Link
                     to={`/tools/${tool.slug}`}
                     className="inline-flex items-center rounded-full border border-white/15 px-4 py-2 text-sm font-medium text-white transition-all duration-300 hover:border-white/30 hover:bg-white/10 hover:shadow-[0_0_18px_rgba(255,255,255,0.08)]"

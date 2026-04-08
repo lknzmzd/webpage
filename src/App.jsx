@@ -9,6 +9,7 @@ import Observer from "./pages/Observer";
 import InMoovPage from "./pages/InMoovPage";
 import CompactRobotPage from "./pages/CompactRobotPage";
 import SmartChessBoardPage from "./pages/SmartChessBoardPage";
+import InstagramAIManager from "./components/tools/InstagramAIManager";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
         <Route path="/projects/inmoov" element={<InMoovPage />} />
         <Route path="/projects/compact-robot" element={<CompactRobotPage />} />
         <Route path="/projects/smart-chess-board" element={<SmartChessBoardPage />} />
+        <Route path="/tools/instagram-ai-manager" element={<InstagramAIManager />} />
       </Routes>
     </BrowserRouter>
   );
