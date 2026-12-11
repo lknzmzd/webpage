@@ -16,11 +16,14 @@ import Jarvis from "./pages/Jarvis";
 import InstagramAIManager from "./pages/InstagramAIManager";
 import DigitalHub from "./pages/DigitalHub";
 import ScrollToTop from "./components/ScrollToTop";
+import RouteSEO from "./components/RouteSEO";
 
 function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <RouteSEO />
+      
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/projects" element={<Projects />} />

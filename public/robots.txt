@@ -1,0 +1,8 @@
+
+# LKNZMZD — Independent Engineering & Digital Systems
+
+User-agent: *
+Allow: /
+
+# XML Sitemap
+Sitemap: https://lknzmzd.com/sitemap.xml

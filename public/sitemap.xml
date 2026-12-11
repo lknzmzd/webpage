@@ -1,0 +1,77 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- MAIN WEBSITE -->
+
+  <url>
+    <loc>https://lknzmzd.com/</loc>
+  </url>
+
+  <url>
+    <loc>https://lknzmzd.com/projects</loc>
+  </url>
+
+  <url>
+    <loc>https://lknzmzd.com/tools</loc>
+  </url>
+
+  <url>
+    <loc>https://lknzmzd.com/about</loc>
+  </url>
+
+  <url>
+    <loc>https://lknzmzd.com/contact</loc>
+  </url>
+
+  <!-- ROBOTICS -->
+
+  <url>
+    <loc>https://lknzmzd.com/projects/inmoov</loc>
+  </url>
+
+  <url>
+    <loc>https://lknzmzd.com/projects/compact-robot</loc>
+  </url>
+
+  <url>
+    <loc>https://lknzmzd.com/projects/smart-chess-board</loc>
+  </url>
+
+  <url>
+    <loc>https://lknzmzd.com/projects/observer</loc>
+  </url>
+
+  <!-- INDUSTRIAL AUTOMATION -->
+
+  <url>
+    <loc>https://lknzmzd.com/tools/robot-log-parser</loc>
+  </url>
+
+  <url>
+    <loc>https://lknzmzd.com/projects/warehouse-pet</loc>
+  </url>
+
+  <!-- ARTIFICIAL INTELLIGENCE -->
+
+  <url>
+    <loc>https://lknzmzd.com/projects/jarvis</loc>
+  </url>
+
+  <url>
+    <loc>https://lknzmzd.com/projects/instagram-ai-manager</loc>
+  </url>
+
+  <!-- QUANTITATIVE RESEARCH -->
+
+  <url>
+    <loc>https://lknzmzd.com/projects/trading-desk</loc>
+  </url>
+
+  <!-- DIGITAL INFRASTRUCTURE -->
+
+  <url>
+    <loc>https://lknzmzd.com/projects/digital-hub</loc>
+  </url>
+
+</urlset>
