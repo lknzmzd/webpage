@@ -1,250 +1,341 @@
+
 import { Link } from "react-router-dom";
 import NavBar from "../components/Navbar";
+import ProjectIntro from "../components/ProjectIntro";
 
-const inmoovImages = [
+const capabilities = [
   {
-    src: "/images/inmoov/inmoov-hero.jpg",
-    alt: "InMoov early assembly",
-    label: "Early Assembly",
+    number: "01",
+    title: "Mechanical Architecture",
+    description:
+      "Modular humanoid construction using 3D-printed structural components, articulated joints and independently assembled body sections.",
   },
   {
-    src: "/images/inmoov/inmoov-head.jpg",
-    alt: "InMoov head prototype",
-    label: "Head Prototype",
+    number: "02",
+    title: "Motion Control",
+    description:
+      "Development of controlled joint movement, servo integration and mechanical coordination across humanoid body components.",
   },
   {
-    src: "/images/inmoov/inmoov-servo.jpg",
-    alt: "InMoov servo test setup",
-    label: "Servo Test",
+    number: "03",
+    title: "Embedded Electronics",
+    description:
+      "Integration of electronic components, actuator wiring and embedded control systems within the physical robot.",
   },
   {
-    src: "/images/inmoov/inmoov-frame.jpg",
-    alt: "InMoov frame structure",
-    label: "Frame Structure",
-  },
-  {
-    src: "/images/inmoov/inmoov-wiring.jpg",
-    alt: "InMoov wiring setup",
-    label: "Wiring Setup",
-  },
-  {
-    src: "/images/inmoov/inmoov-printed-parts.jpg",
-    alt: "InMoov printed parts",
-    label: "Printed Parts",
+    number: "04",
+    title: "Human–Robot Interaction",
+    description:
+      "Exploration of expressive movement, responsive behavior and future intelligent interaction capabilities.",
   },
 ];
 
+const roadmap = [
+  {
+    phase: "Phase 01",
+    title: "Physical Construction",
+    status: "Prototype built",
+    description:
+      "3D printing and assembly of humanoid structural components.",
+  },
+  {
+    phase: "Phase 02",
+    title: "Electromechanical Integration",
+    status: "Development",
+    description:
+      "Actuator installation, wiring, joint calibration and movement testing.",
+  },
+  {
+    phase: "Phase 03",
+    title: "Coordinated Motion",
+    status: "Planned",
+    description:
+      "Development of coordinated gestures and repeatable movement sequences.",
+  },
+  {
+    phase: "Phase 04",
+    title: "Intelligent Interaction",
+    status: "Research",
+    description:
+      "Exploration of perception, voice interaction and AI-assisted control.",
+  },
+];
+
+const technologies = [
+  "3D Printing",
+  "Humanoid Robotics",
+  "Servo Control",
+  "Embedded Systems",
+  "Mechanical Assembly",
+  "Electronics",
+  "Motion Control",
+  "Rapid Prototyping",
+];
+
 const InMoovPage = () => {
-  const scrollingImages = [...inmoovImages, ...inmoovImages];
-
   return (
-    <main className="min-h-screen bg-black px-6 py-24 text-white md:px-10">
-      <style>{`
-        .inmoov-scroll-track {
-          display: flex;
-          gap: 1.5rem;
-          width: max-content;
-          animation: inmoovScroll 32s linear infinite;
-        }
-
-        .inmoov-scroll-wrap:hover .inmoov-scroll-track {
-          animation-play-state: paused;
-        }
-
-        @keyframes inmoovScroll {
-          0% {
-            transform: translateX(0);
-          }
-          100% {
-            transform: translateX(calc(-50% - 0.75rem));
-          }
-        }
-      `}</style>
-
+    <main className="min-h-screen bg-black text-white">
       <NavBar />
 
-      <div className="mx-auto max-w-6xl">
-        <section className="mb-14">
-          <p className="mb-3 text-sm uppercase tracking-[0.2em] text-white/50">
-            LKNZMZD / Projects / InMoov
-          </p>
+      <ProjectIntro
+        category="Robotics"
+        title="InMoov"
+        subtitle="Humanoid Robotics Platform"
+        description="A modular, life-size humanoid robotics project based on the open-source InMoov platform, exploring mechanical assembly, motion control, servo coordination and embedded system integration."
+        image="/img/projects/inmoov.png"
+        status="Active Development"
+        imagePosition="center"
+      />
 
-          <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-            <div>
-              <h1 className="text-4xl font-bold md:text-6xl">
-                InMoov / Humanoid Platform
-              </h1>
-              <p className="mt-6 max-w-3xl text-base leading-7 text-white/70 md:text-lg">
-                A modular humanoid robotics platform built as a full-stack
-                engineering system — combining 3D printing, embedded control,
-                and coordinated motion.
+      <div className="mx-auto max-w-6xl px-6 pb-16 pt-8 md:px-12">
+
+        {/* PROJECT METADATA */}
+        <section className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
+          {[
+            ["Category", "Robotics"],
+            ["Status", "Active Development"],
+            ["Platform", "InMoov"],
+            ["Type", "Physical Prototype"],
+          ].map(([label, value]) => (
+            <div
+              key={label}
+              className="rounded-xl border border-white/10 bg-white/[0.04] p-5"
+            >
+              <p className="text-[10px] uppercase tracking-[0.2em] text-white/40">
+                {label}
+              </p>
+
+              <p className="mt-3 text-sm font-medium text-white">
+                {value}
               </p>
             </div>
+          ))}
+        </section>
 
-            <div className="flex flex-col items-start gap-3 md:items-end">
-              <span className="inline-flex rounded-full border border-yellow-500/20 bg-yellow-500/15 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-yellow-300">
-                Active Development
+        {/* PROJECT OVERVIEW */}
+        <section className="mt-20">
+          <p className="text-xs uppercase tracking-[0.3em] text-[#d4ff00]">
+            01 / Project Overview
+          </p>
+
+          <h2 className="mt-4 text-4xl font-bold">
+            Engineering a humanoid.
+          </h2>
+
+          <p className="mt-6 max-w-4xl leading-8 text-white/55">
+            The project investigates the practical challenges of building
+            a human-scale robotic system through modular construction,
+            mechanical assembly and electronic integration.
+          </p>
+
+          <p className="mt-4 max-w-4xl leading-8 text-white/55">
+            Rather than treating humanoid robotics as a purely software
+            problem, this implementation provides a physical environment
+            for studying mechanical limitations, actuator behavior,
+            structural design and control-system development.
+          </p>
+        </section>
+
+        {/* CAPABILITIES */}
+        <section className="mt-20">
+          <p className="text-xs uppercase tracking-[0.3em] text-[#d4ff00]">
+            02 / Engineering Scope
+          </p>
+
+          <h2 className="mt-4 text-4xl font-bold">
+            System development.
+          </h2>
+
+          <div className="mt-8 grid gap-5 md:grid-cols-2">
+            {capabilities.map((item) => (
+              <div
+                key={item.number}
+                className="rounded-2xl border border-white/10 bg-white/[0.04] p-7 transition hover:border-[#d4ff00]/30"
+              >
+                <span className="text-xs tracking-widest text-[#d4ff00]">
+                  {item.number}
+                </span>
+
+                <h3 className="mt-4 text-xl font-bold">
+                  {item.title}
+                </h3>
+
+                <p className="mt-3 text-sm leading-7 text-white/55">
+                  {item.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* REAL PROTOTYPE */}
+        <section className="mt-20">
+          <p className="text-xs uppercase tracking-[0.3em] text-[#d4ff00]">
+            03 / Physical Development
+          </p>
+
+          <h2 className="mt-4 text-4xl font-bold">
+            From components to reality.
+          </h2>
+
+          <p className="mt-5 max-w-3xl leading-7 text-white/55">
+            Original development photography documenting the physical
+            humanoid prototype, mechanical assembly and ongoing
+            engineering work.
+          </p>
+
+          <div className="mt-8 grid items-center gap-8 rounded-2xl border border-white/10 bg-white/[0.03] p-5 md:grid-cols-2 md:p-8">
+
+            <figure className="overflow-hidden rounded-xl border border-white/10 bg-black">
+              <img
+                src="/img/projects/inmoov/prototype-01.png"
+                alt="Original physical InMoov humanoid robot prototype"
+                loading="lazy"
+                className="max-h-[650px] w-full object-contain"
+              />
+
+              <figcaption className="border-t border-white/10 p-4 text-xs text-white/40">
+                Original prototype photography — LKNZMZD Lab
+              </figcaption>
+            </figure>
+
+            <div className="p-3">
+              <span className="text-xs uppercase tracking-[0.2em] text-[#d4ff00]">
+                Development Archive
               </span>
 
-              <Link
-                to="/projects"
-                className="inline-flex items-center rounded-full border border-white/10 px-4 py-2 text-sm font-medium text-white transition hover:border-white/20 hover:bg-white/8"
-              >
-                ← Back to Project Layer
-              </Link>
-            </div>
-          </div>
-        </section>
+              <h3 className="mt-4 text-3xl font-bold">
+                Physical humanoid prototype.
+              </h3>
 
-        <section className="mb-16">
-          <p className="text-xs uppercase tracking-[0.2em] text-white/40">
-            Build Visuals
-          </p>
-          <p className="mt-4 max-w-3xl text-sm leading-7 text-white/62 md:text-base">
-            Snapshots from early prototyping, mechanical testing, and system
-            integration stages.
-          </p>
+              <p className="mt-5 leading-8 text-white/55">
+                The prototype demonstrates the physical assembly of
+                humanoid structural components, including the head,
+                torso, arm and lower-body sections.
+              </p>
 
-          <div className="inmoov-scroll-wrap relative mt-6 overflow-hidden">
-            <div className="pointer-events-none absolute left-0 top-0 z-10 h-full w-16 bg-gradient-to-r from-black to-transparent" />
-            <div className="pointer-events-none absolute right-0 top-0 z-10 h-full w-16 bg-gradient-to-l from-black to-transparent" />
-
-            <div className="inmoov-scroll-track">
-              {scrollingImages.map((image, index) => (
-                <div key={`${image.src}-${index}`} className="w-[320px] shrink-0">
-                  <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5">
-                    <img
-                      src={image.src}
-                      alt={image.alt}
-                      className="h-[280px] w-full object-cover transition duration-300 hover:scale-[1.03]"
-                    />
+              <div className="mt-8 space-y-4">
+                {[
+                  "3D-printed structural components",
+                  "Modular humanoid body construction",
+                  "Articulated mechanical assemblies",
+                  "Electronic integration and wiring",
+                  "Experimental development platform",
+                ].map((item) => (
+                  <div
+                    key={item}
+                    className="flex items-center gap-3 border-b border-white/10 pb-4 text-sm text-white/70"
+                  >
+                    <span className="text-[#d4ff00]">→</span>
+                    {item}
                   </div>
-                  <p className="mt-3 text-sm text-white/60">{image.label}</p>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
         </section>
 
-        <section className="mb-16 grid gap-6 md:grid-cols-2">
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-6">
-            <h2 className="text-2xl font-semibold">Project Overview</h2>
-            <p className="mt-4 text-sm leading-7 text-white/65 md:text-base">
-              The core idea behind this project is to build a fully functional
-              humanoid robotic system from the ground up. It combines 3D
-              printing, embedded electronics, and control logic to create a
-              physical platform capable of coordinated motion and interaction.
-            </p>
-            <p className="mt-4 text-sm leading-7 text-white/65 md:text-base">
-              Rather than focusing on a single function, the goal is to
-              understand how mechanical structures, servo systems, and software
-              control integrate into a complete robotic architecture.
-            </p>
-          </div>
-
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-6">
-            <h2 className="text-2xl font-semibold">Why It Matters</h2>
-            <p className="mt-4 text-sm leading-7 text-white/65 md:text-base">
-              This project is my entry into full-scale robotics engineering.
-            </p>
-            <p className="mt-4 text-sm leading-7 text-white/65 md:text-base">
-              It goes beyond assembling a humanoid — focusing on understanding
-              how mechanical systems, control logic, and electronics work
-              together under real constraints.
-            </p>
-            <p className="mt-4 text-sm leading-7 text-white/65 md:text-base">
-              It builds the foundation for future systems in robotics, autonomy,
-              and intelligent machines.
-            </p>
-          </div>
-        </section>
-
-        <section className="mb-16 grid gap-6 md:grid-cols-3">
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-6">
-            <h3 className="text-xl font-semibold">Mechanical System</h3>
-            <p className="mt-4 text-sm leading-7 text-white/65">
-              Modular 3D-printed components forming the humanoid structure,
-              designed for joint articulation and structural stability. Includes
-              servo-mounted joints, structural alignment, and iterative part
-              refinement for accurate movement and load handling.
-            </p>
-          </div>
-
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-6">
-            <h3 className="text-xl font-semibold">Control & Electronics</h3>
-            <p className="mt-4 text-sm leading-7 text-white/65">
-              Microcontroller-driven servo control system managing multiple
-              actuators simultaneously. Focuses on power distribution, signal
-              stability, and synchronized motion across joints, with ongoing
-              calibration and testing.
-            </p>
-          </div>
-
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-6">
-            <h3 className="text-xl font-semibold">Motion & Coordination</h3>
-            <p className="mt-4 text-sm leading-7 text-white/65">
-              Development of coordinated movement logic across multiple joints,
-              including timing synchronization and motion sequencing. Aims to
-              achieve smooth, controlled humanoid motion through iterative
-              tuning and system-level integration.
-            </p>
-          </div>
-        </section>
-
-        <section className="mb-16 rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
-          <h2 className="text-2xl font-semibold md:text-3xl">
-            Current Progress
-          </h2>
-          <div className="mt-6 grid gap-4 md:grid-cols-2">
-            <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/40">
-                Completed
-              </p>
-              <ul className="mt-4 space-y-3 text-sm leading-6 text-white/65">
-                <li>Initial humanoid concept and system direction defined</li>
-                <li>
-                  Early 3D printed components and structural prototypes created
-                </li>
-                <li>Servo placement and joint movement testing started</li>
-                <li>Head structure prototyping in progress</li>
-                <li>
-                  Basic control logic and communication between components
-                  established
-                </li>
-              </ul>
-            </div>
-
-            <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/40">
-                Next
-              </p>
-              <ul className="mt-4 space-y-3 text-sm leading-6 text-white/65">
-                <li>Improve multi-servo synchronization and motion coordination</li>
-                <li>Refine mechanical structure and joint alignment</li>
-                <li>Stabilize power delivery and reduce signal noise</li>
-                <li>
-                  Integrate full-body control system and expand movement
-                  capabilities
-                </li>
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        <section className="rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
-          <h2 className="text-2xl font-semibold md:text-3xl">
-            Future Direction
-          </h2>
-          <p className="mt-4 max-w-4xl text-sm leading-7 text-white/65 md:text-base">
-            InMoov is intended to grow from an educational and experimental
-            robotics build into a more integrated humanoid platform with
-            stronger motion coordination, improved structural refinement, and a
-            broader control architecture. Over time, this page can evolve into a
-            full engineering log with media, subsystem notes, electronics
-            details, calibration records, and progressively more advanced
-            movement demonstrations.
+        {/* TECHNOLOGY STACK */}
+        <section className="mt-20">
+          <p className="text-xs uppercase tracking-[0.3em] text-[#d4ff00]">
+            04 / Technical Foundation
           </p>
+
+          <h2 className="mt-4 text-4xl font-bold">
+            Technology stack.
+          </h2>
+
+          <div className="mt-8 flex flex-wrap gap-3">
+            {technologies.map((technology) => (
+              <span
+                key={technology}
+                className="rounded-full border border-white/10 bg-white/[0.05] px-5 py-3 text-sm text-white/70"
+              >
+                {technology}
+              </span>
+            ))}
+          </div>
         </section>
+
+        {/* ROADMAP */}
+        <section className="mt-20">
+          <p className="text-xs uppercase tracking-[0.3em] text-[#d4ff00]">
+            05 / Development Roadmap
+          </p>
+
+          <h2 className="mt-4 text-4xl font-bold">
+            Project evolution.
+          </h2>
+
+          <div className="mt-8 space-y-4">
+            {roadmap.map((item) => (
+              <div
+                key={item.phase}
+                className="rounded-xl border border-white/10 bg-white/[0.04] p-6"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-4">
+                  <span className="text-xs uppercase tracking-widest text-[#d4ff00]">
+                    {item.phase}
+                  </span>
+
+                  <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/60">
+                    {item.status}
+                  </span>
+                </div>
+
+                <h3 className="mt-4 text-xl font-bold">
+                  {item.title}
+                </h3>
+
+                <p className="mt-3 text-sm leading-7 text-white/55">
+                  {item.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* OPEN-SOURCE ATTRIBUTION */}
+        <section className="mt-20 rounded-2xl border border-white/10 bg-white/[0.04] p-8 md:p-12">
+          <p className="text-xs uppercase tracking-[0.3em] text-[#d4ff00]">
+            06 / Open-Source Foundation
+          </p>
+
+          <h2 className="mt-5 text-4xl font-black md:text-5xl">
+            Built on InMoov<span className="text-[#d4ff00]">.</span>
+          </h2>
+
+          <p className="mt-5 max-w-3xl leading-8 text-white/55">
+            InMoov is an open-source humanoid robotics project created
+            by Gaël Langevin. This LKNZMZD project represents a personal
+            implementation, physical construction and experimental
+            development based on the original platform.
+          </p>
+
+          <a
+            href="https://inmoov.fr/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-8 inline-flex rounded-xl bg-[#d4ff00] px-6 py-4 text-sm font-bold text-black transition hover:bg-white"
+          >
+            Visit Original InMoov Project ↗
+          </a>
+        </section>
+
+        {/* FOOTER */}
+        <footer className="mt-20 flex flex-wrap items-center justify-between gap-5 border-t border-white/10 pt-8">
+          <p className="text-xs text-white/35">
+            LKNZMZD — Independent Engineering & Digital Systems
+          </p>
+
+          <Link
+            to="/projects"
+            className="text-sm text-[#d4ff00] transition hover:text-white"
+          >
+            ← All Projects
+          </Link>
+        </footer>
+
       </div>
     </main>
   );

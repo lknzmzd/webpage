@@ -9,11 +9,18 @@ import Observer from "./pages/Observer";
 import InMoovPage from "./pages/InMoovPage";
 import CompactRobotPage from "./pages/CompactRobotPage";
 import SmartChessBoardPage from "./pages/SmartChessBoardPage";
-import InstagramAIManager from "./components/tools/InstagramAIManager";
+import InstagramAIManagerTool from "./components/tools/InstagramAIManager";
+import WarehousePet from "./pages/WarehousePet";
+import TradingDesk from "./pages/TradingDesk";
+import Jarvis from "./pages/Jarvis";
+import InstagramAIManager from "./pages/InstagramAIManager";
+import DigitalHub from "./pages/DigitalHub";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/projects" element={<Projects />} />
@@ -25,7 +32,12 @@ function App() {
         <Route path="/projects/inmoov" element={<InMoovPage />} />
         <Route path="/projects/compact-robot" element={<CompactRobotPage />} />
         <Route path="/projects/smart-chess-board" element={<SmartChessBoardPage />} />
-        <Route path="/tools/instagram-ai-manager" element={<InstagramAIManager />} />
+        <Route path="/tools/instagram-ai-manager" element={<InstagramAIManagerTool />} />
+        <Route path="/projects/warehouse-pet" element={<WarehousePet />} />
+        <Route path="/projects/trading-desk" element={<TradingDesk />} />
+        <Route path="/projects/jarvis" element={<Jarvis />} />
+        <Route path="/projects/instagram-ai-manager" element={<InstagramAIManager />} />
+        <Route path="/projects/digital-hub" element={<DigitalHub />} />
       </Routes>
     </BrowserRouter>
   );

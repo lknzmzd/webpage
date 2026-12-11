@@ -5,189 +5,139 @@ const tools = [
   {
     id: "TL-01",
     title: "Robot Log Parser",
-    slug: "robot-log-parser",
-    status: "Live",
-    type: "Log Processing / Automation",
-    env: "Warehouse Robotics",
-    lastUpdate: "2026-03-23 14:32",
-    outputFlow: [
-      "AI Monitor (operational monitoring)",
-      "Incident Classifier (downstream processing)",
-    ],
-    description:
-      "Converts raw warehouse robot incident logs into standardized TSV format for Feishu. Includes rule-based classification, validation, and assisted correction for unmatched cases.",
+    category: "Industrial Automation",
+    access: "Public Access",
+    image: "/img/projects/interface.png",
+    url: "https://tkservice-public.lknzmzd.xyz/",
+    project: "/tools/robot-log-parser",
+    action: "Launch Application",
+    description: "Transform raw robot incident messages into standardized operational records, structured TSV output and shift reports.",
   },
-  
   {
     id: "TL-02",
     title: "Instagram AI Manager",
-    slug: "instagram-ai-manager",
-    status: "Active",
-    type: "Content Automation / AI",
-    env: "Social Media System",
-    outputFlow: [
-      "generates captions and prompts",
-      "creates media assets",
-      "uploads to storage",
-      "publishes via Instagram API",
-    ],
-    description:
-      "Automated content generation and publishing pipeline for Instagram using AI, media processing, storage handling, and API-based deployment.",
+    category: "Artificial Intelligence",
+    access: "Experimental",
+    image: "/img/projects/instagram-ai-manager.png",
+    url: "https://ai.lknzmzd.xyz/",
+    project: "/projects/instagram-ai-manager",
+    action: "Launch Application",
+    description: "Explore AI-powered content generation, media processing and automated social media publishing.",
   },
-
   {
     id: "TL-03",
-    title: "Incident Classifier",
-    slug: "incident-classifier",
-    status: "Planned",
-    type: "Incident Processing / Operations",
-    env: "Internal Workflow Layer",
-    outputFlow: [
-      "receives structured incident data",
-      "drives downstream workflow logic",
-    ],
-    description:
-      "Future internal utility for categorizing robot incidents and improving operational workflows.",
+    title: "Warehouse Pet",
+    category: "Industrial Robotics",
+    access: "Authorized Access",
+    image: "/img/projects/warehouse-pet/cover.png",
+    url: "https://jdwarehousepet.lknzmzd.com",
+    project: "/projects/warehouse-pet",
+    action: "Visit Release Portal",
+    description: "Desktop monitoring companion, robot fault awareness and controlled software distribution.",
+  },
+  {
+    id: "TL-04",
+    title: "JDPet Workspace",
+    category: "Operational Intelligence",
+    access: "Invitation Only",
+    image: "/img/projects/warehouse-pet/workspace.png",
+    url: "https://jdpet.lknzmzd.com",
+    project: "/projects/warehouse-pet",
+    action: "Open Workspace",
+    description: "Central workspace for authorized technicians, incident management and team coordination.",
+  },
+  {
+    id: "TL-05",
+    title: "LKNZMZD Digital Hub",
+    category: "Digital Infrastructure",
+    access: "Public Access",
+    image: "/img/projects/digital-hub.png",
+    url: "https://lknzmzd.xyz/",
+    project: "/projects/digital-hub",
+    action: "Visit Digital Hub",
+    description: "An interactive digital environment connecting engineering projects, creative platforms and experimental web technologies.",
   },
 ];
 
-const Tools = () => {
-  return (
-    <main className="min-h-screen bg-black px-6 py-24 text-white md:px-10">
-      <NavBar />
-
-      <div className="mx-auto max-w-6xl">
-        <div className="mb-12 flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
-          <div>
-            <p className="mb-3 text-sm uppercase tracking-[0.22em] text-white/45">
-              LKNZMZD / System / Tooling
-            </p>
-
-            <h1 className="text-4xl font-bold uppercase tracking-[0.08em] md:text-6xl">
-              System Layer — Tooling
-            </h1>
-
-            <p className="mt-6 max-w-3xl text-base leading-7 text-white/70 md:text-lg">
-              Operational utilities developed for robotics, automation,
-              debugging, and system-level workflows.
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-4 text-[11px] uppercase tracking-[0.18em] text-white/50 backdrop-blur-sm">
-            <div className="mb-2">
-              <span className="text-white/28">System State:</span> Active
-            </div>
-            <div>
-              <span className="text-white/28">Tooling Layer:</span> Operational
-            </div>
-          </div>
-        </div>
-
-        <section className="mb-8 rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm md:p-8">
-          <p className="mb-3 text-xs uppercase tracking-[0.22em] text-white/40">
-            System Context
-          </p>
-
-          <p className="max-w-4xl text-sm leading-7 text-white/72 md:text-base">
-            These tools are not standalone products. They are internal
-            components of a broader engineering system built to support robotics
-            operations, process real-world incident data, automate workflows,
-            and strengthen practical system output.
-          </p>
-        </section>
-
-        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {tools.map((tool) => {
-            const isLive = tool.status === "Live";
-            const isActive = tool.status === "Active";
-
-            return (
-              <div
-                key={tool.slug}
-                className={`group rounded-2xl p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-[2px] ${
-                  isLive
-                    ? "border border-green-400/20 bg-gradient-to-b from-green-500/[0.07] to-white/[0.04] hover:border-green-300/30 hover:shadow-[0_0_45px_rgba(74,222,128,0.10)]"
-                    : isActive
-                    ? "border border-purple-400/20 bg-gradient-to-b from-purple-500/[0.07] to-white/[0.04] hover:border-purple-300/30 hover:shadow-[0_0_45px_rgba(168,85,247,0.12)]"
-                    : "border border-white/10 bg-white/[0.04] hover:border-white/25 hover:bg-white/[0.07] hover:shadow-[0_0_40px_rgba(255,255,255,0.08)]"
-                }`}
-              >
-                <div className="mb-5 flex items-start justify-between gap-4">
-                  <div>
-                    <p className="mb-2 text-[11px] uppercase tracking-[0.22em] text-white/35">
-                      Module ID / {tool.id}
-                    </p>
-                    <h2 className="text-2xl font-semibold leading-tight">
-                      {tool.title}
-                    </h2>
-                  </div>
-
-                  <span
-                    className={`rounded-full px-3 py-1 text-[11px] font-medium uppercase tracking-[0.16em] ${
-                      isLive
-                        ? "border border-green-400/20 bg-green-500/10 text-green-300"
-                        : isActive
-                        ? "border border-purple-400/20 bg-purple-500/10 text-purple-300"
-                        : "border border-white/10 bg-white/5 text-white/50"
-                    }`}
-                  >
-                    {tool.status}
-                  </span>
-                </div>
-
-                <p className="mb-5 text-sm leading-6 text-white/65">
-                  {tool.description}
-                </p>
-
-                <div className="mb-6 space-y-2 border-t border-white/8 pt-4 text-[11px] uppercase tracking-[0.14em] text-white/42">
-                  <div>
-                    <span className="text-white/28">Status:</span> {tool.status}
-                  </div>
-
-                  <div>
-                    <span className="text-white/28">Type:</span> {tool.type}
-                  </div>
-
-                  <div>
-                    <span className="text-white/28">Env:</span> {tool.env}
-                  </div>
-
-                  {isLive && tool.lastUpdate && (
-                    <div>
-                      <span className="text-white/28">Last Update:</span>{" "}
-                      {tool.lastUpdate}
-                    </div>
-                  )}
-
-                  <div className="pt-1">
-                    <span className="text-white/28">Output Flow:</span>
-                    <div className="mt-2 space-y-1 text-white/50 normal-case tracking-normal">
-                      {tool.outputFlow.map((item, index) => (
-                        <div key={index}>→ {item}</div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-
-                {(isLive || isActive) ? (
-                  <Link
-                    to={`/tools/${tool.slug}`}
-                    className="inline-flex items-center rounded-full border border-white/15 px-4 py-2 text-sm font-medium text-white transition-all duration-300 hover:border-white/30 hover:bg-white/10 hover:shadow-[0_0_18px_rgba(255,255,255,0.08)]"
-                  >
-                    Launch Module
-                  </Link>
-                ) : (
-                  <span className="inline-flex items-center rounded-full border border-white/10 px-4 py-2 text-sm font-medium text-white/40">
-                    Planned Module
-                  </span>
-                )}
-              </div>
-            );
-          })}
-        </div>
-      </div>
-    </main>
-  );
+const accessStyles = {
+  "Public Access": "border-green-400/20 bg-green-500/10 text-green-300",
+  "Experimental": "border-purple-400/20 bg-purple-500/10 text-purple-300",
+  "Authorized Access": "border-amber-400/20 bg-amber-500/10 text-amber-300",
+  "Invitation Only": "border-amber-400/20 bg-amber-500/10 text-amber-300",
 };
+
+const ToolCard = ({ tool }) => (
+  <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] transition duration-300 hover:border-[#d4ff00]/40">
+    <div className="relative aspect-video overflow-hidden bg-[#101010]">
+      <img
+        src={tool.image}
+        alt={`${tool.title} preview`}
+        loading="lazy"
+        className="h-full w-full object-cover transition duration-500 motion-safe:group-hover:scale-105"
+        onError={(event) => { event.currentTarget.style.display = "none"; }}
+      />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+    </div>
+    <div className="flex flex-1 flex-col p-6 md:p-8">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <p className="text-[10px] uppercase tracking-[0.2em] text-white/40">
+          Application / {tool.id}
+        </p>
+        <span className={`rounded-full border px-3 py-1 text-[10px] uppercase tracking-wider ${accessStyles[tool.access]}`}>
+          {tool.access}
+        </span>
+      </div>
+      <p className="mt-5 text-xs uppercase tracking-wider text-[#d4ff00]">{tool.category}</p>
+      <h2 className="mt-3 text-2xl font-bold md:text-3xl">{tool.title}</h2>
+      <p className="mb-8 mt-4 text-sm leading-7 text-white/60">{tool.description}</p>
+      <div className="mt-auto flex flex-col gap-3">
+        <a href={tool.url} target="_blank" rel="noopener noreferrer"
+          className="flex items-center justify-between gap-4 rounded-xl bg-[#d4ff00] px-5 py-4 text-sm font-bold text-black transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d4ff00]">
+          {tool.action}<span aria-hidden="true">↗</span>
+        </a>
+        <Link to={tool.project}
+          className="flex items-center justify-center rounded-xl border border-white/10 px-5 py-3 text-sm text-white/60 transition hover:border-white/30 hover:text-white">
+          Project Details <span className="ml-2" aria-hidden="true">→</span>
+        </Link>
+      </div>
+    </div>
+  </article>
+);
+
+const Tools = () => (
+  <main className="min-h-screen bg-black text-white">
+    <NavBar />
+    <div className="mx-auto max-w-6xl px-6 pb-24 pt-32 md:px-12 md:pt-40">
+      <header className="mb-12">
+        <p className="text-xs uppercase tracking-[0.3em] text-[#d4ff00]">LKNZMZD / Application Center</p>
+        <h1 className="mt-5 text-5xl font-black uppercase leading-[0.95] tracking-tight md:text-7xl">
+          Engineering Tools<span className="text-[#d4ff00]">.</span>
+        </h1>
+        <p className="mt-6 max-w-3xl text-base leading-7 text-white/60 md:text-lg">
+          Access operational software, digital platforms and experimental engineering applications.
+        </p>
+        <p className="mt-5 text-sm text-white/45">
+          Some applications require authorization. Use only synthetic or non-confidential data in public tools.
+        </p>
+      </header>
+      <section aria-label="Available applications" className="grid gap-6 md:grid-cols-2">
+        {tools.map((tool) => <ToolCard key={tool.id} tool={tool} />)}
+      </section>
+      <section className="mt-20 rounded-2xl border border-white/10 bg-white/[0.04] p-8 md:p-12">
+        <p className="text-xs uppercase tracking-[0.3em] text-[#d4ff00]">Engineering Portfolio</p>
+        <h2 className="mt-4 text-3xl font-bold">Explore the systems behind the tools.</h2>
+        <p className="mt-4 max-w-2xl text-sm leading-7 text-white/60">
+          Discover project architecture, research objectives, prototypes and ongoing engineering development.
+        </p>
+        <Link to="/projects" className="mt-7 inline-flex rounded-xl border border-white/20 px-6 py-3 text-sm transition hover:border-[#d4ff00] hover:text-[#d4ff00]">
+          Explore All Projects →
+        </Link>
+      </section>
+      <footer className="mt-20 border-t border-white/10 pt-8 text-xs text-white/40">
+        LKNZMZD — Independent Engineering &amp; Digital Systems
+      </footer>
+    </div>
+  </main>
+);
 
 export default Tools;
