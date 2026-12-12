@@ -10,7 +10,7 @@ const DEFAULT_TITLE =
 const DEFAULT_DESCRIPTION =
   "LKNZMZD is an independent engineering initiative by Ilkin Azimzade, exploring robotics, industrial automation, artificial intelligence, software platforms and experimental engineering systems.";
 
-const DEFAULT_IMAGE = "/img/og-cover.png";
+const DEFAULT_IMAGE = "/og-cover.png";
 
 function setMeta(attribute, key, content) {
   let element = document.head.querySelector(
