@@ -24,18 +24,10 @@ const Hero = () => {
   };
 
   useEffect(() => {
-    if (loadedVideos >= totalVideos - 1) {
+    if (loadedVideos === totalVideos - 1) {
       setLoading(false);
     }
   }, [loadedVideos]);
-
-  useEffect(() => {
-    const loadingTimeout = setTimeout(() => {
-      setLoading(false);
-    }, 1500);
-
-    return () => clearTimeout(loadingTimeout);
-  }, []);
 
   const handleMiniVdClick = () => {
     setHasClicked(true);
