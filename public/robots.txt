@@ -5,4 +5,4 @@ User-agent: *
 Allow: /
 
 # XML Sitemap
-Sitemap: https://lknzmzd.com/sitemap.xml
+Sitemap: https://www.lknzmzd.com/sitemap.xml

@@ -2,7 +2,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const SITE_URL = "https://lknzmzd.com";
+const SITE_URL = "https://www.lknzmzd.com";
 
 const DEFAULT_TITLE =
   "LKNZMZD — Robotics, AI & Engineering Systems";

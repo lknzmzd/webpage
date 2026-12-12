@@ -14,7 +14,7 @@ const domainNodes = [
     type: "CORE",
     status: "ACTIVE",
     role: "Main system interface",
-    href: "https://lknzmzd.com",
+    href: "https://www.lknzmzd.com",
     icon: Cpu,
   },
   {

@@ -5,7 +5,7 @@ const platforms = [
     title: "Engineering Platform",
     description:
       "Robotics, artificial intelligence, automation and engineering projects.",
-    href: "https://lknzmzd.com/",
+    href: "https://www.lknzmzd.com/",
   },
   {
     domain: "LKNZMZD.NET",
