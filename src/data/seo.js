@@ -2,8 +2,8 @@
 export const seoConfig = {
   "/": {
     description:
-      "LKNZMZD is an independent engineering initiative by Ilkin Azimzade, exploring robotics, industrial automation, artificial intelligence and experimental engineering systems.",
-    image: "/img/og-cover.png",
+      "LKNZMZD is the independent engineering platform of Ilkin Azimzade, a Germany-based automation and robotics specialist developing AI, software and hardware projects.",
+    image: "/og-cover.png",
   },
 
   "/projects": {
@@ -19,9 +19,9 @@ export const seoConfig = {
   },
 
   "/about": {
-    title: "About",
+    title: "Ilkin Azimzade — Founder & Engineering Lab",
     description:
-      "Discover the engineering identity, development philosophy and long-term vision behind LKNZMZD, an independent initiative by Ilkin Azimzade.",
+      "Meet Ilkin Azimzade, the Germany-based automation and robotics specialist behind LKNZMZD, and explore his independent engineering projects and technical focus.",
   },
 
   "/contact": {
