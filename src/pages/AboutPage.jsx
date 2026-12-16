@@ -21,11 +21,37 @@ const AboutPage = () => (
         </h1>
 
         <p className="mt-8 max-w-3xl text-lg leading-relaxed text-white/60">
-          An independent engineering initiative exploring robotics,
-          artificial intelligence, industrial automation and digital
-          systems.
+          An independent engineering initiative founded by Ilkin Azimzade, exploring robotics,
+          artificial intelligence, industrial automation and digital systems.
         </p>
       </header>
+
+      {/* Founder / Professional identity */}
+      <section aria-labelledby="founder-heading" className="mt-12 grid gap-8 rounded-2xl border border-white/10 bg-white/[0.04] p-6 sm:grid-cols-[160px_1fr] md:p-8">
+        <img
+          src="https://www.lknzmzd.net/assets/profile.jpg"
+          alt="Official professional portrait of Ilkin Azimzade, founder of LKNZMZD"
+          width="853"
+          height="936"
+          loading="lazy"
+          decoding="async"
+          className="w-full max-w-[160px] rounded-xl border border-white/10 object-cover"
+        />
+        <div>
+          <p className="text-xs uppercase tracking-[0.3em] text-[#d4ff00]">Founder / Engineering</p>
+          <h2 id="founder-heading" className="mt-3 text-3xl font-bold">Ilkin Azimzade</h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-white/60">
+            Ilkin Azimzade is a Germany-based warehouse automation and robotics specialist and the founder of LKNZMZD.
+            His independent engineering work explores autonomous mobile robots, applied AI, operational software,
+            embedded systems and physical robotics prototypes.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-4 text-sm">
+            <a className="text-[#d4ff00] underline underline-offset-4" href="https://www.lknzmzd.net/">Professional portfolio</a>
+            <a className="text-[#d4ff00] underline underline-offset-4" href="https://github.com/lknzmzd">GitHub projects</a>
+            <a className="text-[#d4ff00] underline underline-offset-4" href="https://www.linkedin.com/in/lknzmzd/">LinkedIn profile</a>
+          </div>
+        </div>
+      </section>
 
       {/* 01 / Engineering Identity */}
       <section className="mt-16 md:mt-20">
