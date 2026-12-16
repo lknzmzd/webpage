@@ -5,10 +5,10 @@ import { useLocation } from "react-router-dom";
 const SITE_URL = "https://www.lknzmzd.com";
 
 const DEFAULT_TITLE =
-  "LKNZMZD — Robotics, AI & Engineering Systems";
+  "LKNZMZD — Robotics & AI by Ilkin Azimzade";
 
 const DEFAULT_DESCRIPTION =
-  "LKNZMZD is an independent engineering initiative by Ilkin Azimzade, exploring robotics, industrial automation, artificial intelligence, software platforms and experimental engineering systems.";
+  "LKNZMZD is the independent engineering platform of Ilkin Azimzade, a Germany-based automation and robotics specialist developing AI, software and hardware projects.";
 
 const DEFAULT_IMAGE = "/og-cover.png";
 
