@@ -39,9 +39,9 @@ const About = () => {
         />
 
         <div className="about-subtext">
-          <p>Welcome to my world of robotics and innovation</p>
+          <p>Independent engineering by <a href="/about" className="underline underline-offset-4">Ilkin Azimzade</a></p>
           <p className="text-gray-500">
-            I build intelligent machines, code advanced systems, and share my journey—from prototypes to production
+            Explore my work in robotics, warehouse automation, applied AI and intelligent software—from experiments to practical engineering tools.
           </p>
         </div>
       </div>
